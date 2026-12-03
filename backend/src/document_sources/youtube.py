@@ -14,6 +14,27 @@ from src.shared.constants import YOUTUBE_CHUNK_SIZE_SECONDS
 logger = logging.getLogger(__name__)
 
 
+_YOUTUBE_ID = r"([0-9A-Za-z_-]{11})"
+_YOUTUBE_ID_PATTERNS = [
+    re.compile(r"(?:v=)" + _YOUTUBE_ID),
+    re.compile(r"youtu\.be/" + _YOUTUBE_ID),
+    re.compile(r"/embed/" + _YOUTUBE_ID),
+    re.compile(r"/shorts/" + _YOUTUBE_ID),
+]
+
+
+def parse_youtube_id(url: str):
+    """Extract an 11-character YouTube video id from watch, short, embed, or youtu.be URLs."""
+    text = (url or "").strip()
+    for pat in _YOUTUBE_ID_PATTERNS:
+        match = pat.search(text)
+        if match:
+            return match.group(1)
+    return None
+
+
+
+
 def get_youtube_transcript(youtube_id):
     """
     Fetches the transcript for a given YouTube video ID.
@@ -75,10 +96,9 @@ def get_documents_from_youtube(url):
         LLMGraphBuilderException: If transcript is not available or URL is invalid.
     """
     try:
-        match = re.search(r'(?:v=)([0-9A-Za-z_-]{11})\s*', url)
-        if not match:
+        youtube_id = parse_youtube_id(url)
+        if not youtube_id:
             raise ValueError("Invalid YouTube URL or ID not found.")
-        youtube_id = match.group(1)
         transcript = get_youtube_transcript(youtube_id)
         transcript_content = ''
         counter = YOUTUBE_CHUNK_SIZE_SECONDS

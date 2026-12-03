@@ -139,5 +139,19 @@ class TestApiResponse(unittest.TestCase):
         self.assertNotIn("success_count", resp)
 
 
+class TestYoutubeId(unittest.TestCase):
+    def test_youtu_be_embed_and_shorts_urls_parse(self) -> None:
+        cases = {
+            "https://youtu.be/dQw4w9WgXcQ": "dQw4w9WgXcQ",
+            "https://www.youtube.com/embed/dQw4w9WgXcQ": "dQw4w9WgXcQ",
+            "https://www.youtube.com/shorts/dQw4w9WgXcQ": "dQw4w9WgXcQ",
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ": "dQw4w9WgXcQ",
+        }
+        for url, expected in cases.items():
+            with self.subTest(url=url):
+                youtube_id, _pages = get_documents_from_youtube(url)
+                self.assertEqual(youtube_id, expected)
+
+
 if __name__ == "__main__":
     unittest.main()
