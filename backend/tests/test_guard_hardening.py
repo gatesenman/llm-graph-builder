@@ -153,5 +153,15 @@ class TestYoutubeId(unittest.TestCase):
                 self.assertEqual(youtube_id, expected)
 
 
+class TestProcessNodeDates(unittest.TestCase):
+    def test_stdlib_datetime_is_isoformat_string(self) -> None:
+        created = dt.datetime(2024, 1, 2, 3, 4, 5)
+        node = FakeNode("n1", ["Person"], {"created": created, "name": "Ada"})
+        out = process_node(node)
+        self.assertIsInstance(out["properties"]["created"], str)
+        self.assertEqual(out["properties"]["created"], created.isoformat())
+        self.assertEqual(out["properties"]["name"], "Ada")
+
+
 if __name__ == "__main__":
     unittest.main()

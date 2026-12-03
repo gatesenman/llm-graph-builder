@@ -1,4 +1,5 @@
 import logging
+import datetime as dt
 from neo4j import time 
 from neo4j import GraphDatabase
 from src.shared.common_fn import get_value_from_env
@@ -88,7 +89,7 @@ def process_node(node):
             if key in ["embedding", "text", "summary"]:
                 continue
             value = node.get(key)
-            if isinstance(value, time.DateTime):
+            if isinstance(value, time.DateTime) or isinstance(value, (dt.datetime, dt.date)):
                 node_element["properties"][key] = value.isoformat()
                 # logging.debug(f"Processed datetime property for {key}: {value.isoformat()}")
             else:
