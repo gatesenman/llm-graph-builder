@@ -4,7 +4,7 @@ from langchain_core.documents import Document
 from langchain_neo4j import Neo4jGraph
 from langchain_text_splitters import TokenTextSplitter
 
-from src.document_sources.youtube import get_calculated_timestamps, get_chunks_with_timestamps
+from src.document_sources.youtube import get_calculated_timestamps, get_chunks_with_timestamps, parse_youtube_id
 from src.shared.common_fn import get_value_from_env
 
 logging.basicConfig(format="%(asctime)s - %(message)s", level="INFO")
@@ -57,8 +57,7 @@ class CreateChunksofDocument:
         elif 'length' in first_metadata:
             # YouTube transcript or similar
             if len(self.pages) == 1 or (len(self.pages) > 1 and self.pages[1].page_content.strip() == ''):
-                match = re.search(r'(?:v=)([0-9A-Za-z_-]{11})\s*', self.pages[0].metadata.get('source', ''))
-                youtube_id = match.group(1) if match else None
+                youtube_id = parse_youtube_id(self.pages[0].metadata.get('source', '') or '')
                 chunks_without_time_range = text_splitter.split_documents([self.pages[0]])
                 if youtube_id:
                     chunks = get_calculated_timestamps(chunks_without_time_range, youtube_id)
