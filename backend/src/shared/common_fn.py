@@ -314,6 +314,8 @@ def last_url_segment(url):
 def get_value_from_env(key_name: str, default_value: Any = None, data_type: type = str):
   
   value = os.getenv(key_name, None)
+  if isinstance(value, str):
+    value = value.strip()
   if value is not None and value != '':
     return convert_type(value, data_type)
   elif default_value is not None:

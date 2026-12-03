@@ -186,5 +186,16 @@ class TestProcessNodeErrors(unittest.TestCase):
         self.assertEqual(ids, ["ok"])
 
 
+class TestEnvValues(unittest.TestCase):
+    def test_whitespace_only_env_falls_back_to_default(self) -> None:
+        key = "LGB_GUARD_WHITESPACE_ENV"
+        os.environ[key] = "   \t  "
+        try:
+            value = get_value_from_env(key, 10000, "int")
+        finally:
+            os.environ.pop(key, None)
+        self.assertEqual(value, 10000)
+
+
 if __name__ == "__main__":
     unittest.main()
