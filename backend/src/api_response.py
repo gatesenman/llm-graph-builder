@@ -25,6 +25,7 @@ def create_api_response(status,success_count=None,failed_count=None, data=None, 
     
     if success_count is not None:
       response['success_count']=success_count
+    if failed_count is not None:
       response['failed_count']=failed_count
     
     if message is not None:
