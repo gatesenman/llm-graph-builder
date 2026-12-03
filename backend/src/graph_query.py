@@ -121,7 +121,9 @@ def extract_node_elements(records):
                     # logging.debug(f"Skipping already processed node with ID: {node.element_id}")
                     continue
                 seen_element_ids.add(node.element_id)
-                node_element = process_node(node) 
+                node_element = process_node(node)
+                if node_element is None:
+                    continue
                 node_elements.append(node_element)
                 # logging.info(f"Processed node with ID: {node.element_id}")
 

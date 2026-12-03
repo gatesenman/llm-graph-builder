@@ -163,5 +163,28 @@ class TestProcessNodeDates(unittest.TestCase):
         self.assertEqual(out["properties"]["name"], "Ada")
 
 
+class TestProcessNodeErrors(unittest.TestCase):
+    def test_broken_node_is_not_appended_as_none(self) -> None:
+        class Boom:
+            element_id = "bad"
+
+            @property
+            def labels(self):
+                raise RuntimeError("no labels")
+
+            def __iter__(self):
+                return iter(())
+
+            def get(self, key):
+                return None
+
+        records = [{"nodes": [Boom(), FakeNode("ok", ["Doc"], {"title": "x"})]}]
+        result = extract_node_elements(records)
+        self.assertIsNotNone(result)
+        self.assertTrue(all(item is not None for item in result), f"got {result!r}")
+        ids = [item["element_id"] for item in result]
+        self.assertEqual(ids, ["ok"])
+
+
 if __name__ == "__main__":
     unittest.main()
