@@ -10,7 +10,7 @@ Esta aplicación le permite cargar archivos de varias fuentes (máquina local, G
 
 ¿Quiere **abrirlo y usarlo de inmediato**? Aquí hay una aplicación de escritorio transplataforma de un clic: haga doble clic para iniciar y levantará automáticamente el servidor incluido y cargará la interfaz. El entorno de ejecución está **todo incluido, y el primer arranque no necesita red**. La interfaz está **en chino por defecto** (puede cambiar a English en la esquina superior derecha) e incluye un panel de «**Ajustes del sistema**» donde puede configurar en la interfaz grandes modelos (incluidos compatibles con OpenAI / personalizados, como **DeepSeek**, Kimi, Zhipu y otros) y opciones del sistema.
 
-- Descarga directa (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases>
+- Descarga directa (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases> (no release published yet; build via [`desktop/README.md`](desktop/README.md))
 - Método de compilación, principios de ejecución sin conexión y notas de ajustes del sistema: [`desktop/README.md`](desktop/README.md)
 
 > La aplicación de escritorio no incluye una base de datos Neo4j. Tras el arranque, rellene una instancia local o de [Neo4j Aura](https://console.neo4j.io/) (nivel gratuito) en el diálogo «Conectar a Neo4j».

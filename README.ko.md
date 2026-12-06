@@ -10,7 +10,7 @@
 
 **열어서 바로 쓰고 싶으신가요?** 크로스 플랫폼 원클릭 데스크톱 앱이 있습니다. 두 번 클릭하여 시작하면 내장 백엔드를 자동으로 올리고 화면을 불러옵니다. 실행 환경은 **모두 내장되어 있으며, 첫 시작에 네트워크가 필요 없습니다**. 화면은 **기본적으로 중국어**이며(오른쪽 위에서 English로 전환 가능), 내장 「**시스템 설정**」 패널에서 대규모 모델(**DeepSeek**, Kimi, 지푸 등의 OpenAI 호환 / 사용자 지정 포함)과 시스템 옵션을 직접 구성할 수 있습니다.
 
-- 직접 다운로드(Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases>
+- 직접 다운로드(Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases> (no release published yet; build via [`desktop/README.md`](desktop/README.md))
 - 빌드 방법, 오프라인 실행 원리, 시스템 설정 설명: [`desktop/README.md`](desktop/README.md)
 
 > 데스크톱 앱에는 Neo4j 데이터베이스가 내장되어 있지 않습니다. 시작 후 「Neo4j에 연결」 대화 상자에 로컬 또는 [Neo4j Aura](https://console.neo4j.io/)(무료 요금제) 인스턴스를 넣으면 됩니다.

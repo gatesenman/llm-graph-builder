@@ -10,7 +10,7 @@ Cette application vous permet de téléverser des fichiers depuis diverses sourc
 
 Vous voulez **l'ouvrir et l'utiliser tout de suite** ? Une application de bureau multiplateforme en un clic est fournie ici : double-cliquez pour démarrer, elle lance automatiquement le serveur inclus et charge l'interface. L'environnement d'exécution est **entièrement inclus, et le premier démarrage n'a pas besoin de réseau**. L'interface est **en chinois par défaut** (vous pouvez passer à English en haut à droite) et comprend un panneau « **Réglages système** » où vous pouvez configurer dans l'interface de grands modèles (y compris compatibles OpenAI / personnalisés, comme **DeepSeek**, Kimi, Zhipu et d'autres) et des options système.
 
-- Téléchargement direct (Windows / Linux / macOS) : <https://github.com/gatesenman/llm-graph-builder/releases>
+- Téléchargement direct (Windows / Linux / macOS) : <https://github.com/gatesenman/llm-graph-builder/releases> (no release published yet; build via [`desktop/README.md`](desktop/README.md))
 - Méthode de construction, principes d'exécution hors ligne et notes des réglages système : [`desktop/README.md`](desktop/README.md)
 
 > L'application de bureau n'inclut pas de base de données Neo4j. Après le démarrage, renseignez une instance locale ou [Neo4j Aura](https://console.neo4j.io/) (offre gratuite) dans le dialogue « Se connecter à Neo4j ».
