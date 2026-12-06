@@ -10,7 +10,7 @@ Esta aplicação permite carregar ficheiros de várias fontes (máquina local, G
 
 Quer **abrir e usar de imediato**? Há aqui uma aplicação de ambiente de trabalho multiplataforma de um clique: faça duplo clique para iniciar e ela levanta automaticamente o servidor incluído e carrega a interface. O tempo de execução está **tudo incluído, e a primeira arranque não precisa de rede**. A interface está **em chinês por predefinição** (pode mudar para English no canto superior direito) e inclui um painel «**Definições do sistema**» onde pode configurar na interface grandes modelos (incluindo compatíveis com OpenAI / personalizados, como **DeepSeek**, Kimi, Zhipu e outros) e opções do sistema.
 
-- Transferência direta (Windows / Linux / macOS): <https://github.com/gaosichun888/llm-graph-builder/releases/tag/v1.0.0-win>
+- Transferência direta (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases>
 - Método de compilação, princípios de execução sem ligação e notas das definições do sistema: [`desktop/README.md`](desktop/README.md)
 
 > A aplicação de ambiente de trabalho não inclui uma base de dados Neo4j. Após o arranque, preencha uma instância local ou [Neo4j Aura](https://console.neo4j.io/) (nível gratuito) no diálogo «Ligar ao Neo4j».
