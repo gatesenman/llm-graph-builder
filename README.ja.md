@@ -10,7 +10,7 @@
 
 **開いてすぐ使いたい**ですか？クロスプラットフォームのワンクリックデスクトップアプリがあります。ダブルクリックで起動すると、組み込みバックエンドを自動で立ち上げ、画面を読み込みます。実行環境は**すべて同梱され、初回起動にネットは不要**です。画面は**既定で中国語**（右上で English に切り替え可能）で、組み込みの「**システム設定**」パネルから、大規模モデル（**DeepSeek**、Kimi、智譜などの OpenAI 互換 / カスタムを含む）とシステムオプションを直接構成できます。
 
-- 直接ダウンロード（Windows / Linux / macOS）：<https://github.com/gaosichun888/llm-graph-builder/releases/tag/v1.0.0-win>
+- 直接ダウンロード（Windows / Linux / macOS）：<https://github.com/gatesenman/llm-graph-builder/releases>
 - 構築方法、オフライン実行の原理、システム設定の説明：[`desktop/README.md`](desktop/README.md)
 
 > デスクトップアプリに Neo4j データベースは同梱されていません。起動後、「Neo4j に接続」ダイアログに、ローカルまたは [Neo4j Aura](https://console.neo4j.io/)（無料版）のインスタンスを入れてください。

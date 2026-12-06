@@ -10,7 +10,7 @@ Diese Anwendung lässt Sie Dateien aus verschiedenen Quellen hochladen (lokaler 
 
 Möchten Sie **öffnen und sofort nutzen**? Hier gibt es eine plattformübergreifende Ein-Klick-Desktop-App: doppelklicken Sie zum Start, und sie hebt automatisch das eingebaute Backend und lädt die Oberfläche. Die Laufzeit ist **vollständig mitgeliefert, und der erste Start braucht kein Netz**. Die Oberfläche ist **standardmäßig auf Chinesisch** (oben rechts können Sie auf English wechseln) und enthält eine Leiste „**Systemeinstellungen**“, in der Sie in der Oberfläche große Modelle (einschließlich OpenAI-kompatibler / benutzerdefinierter wie **DeepSeek**, Kimi, Zhipu und andere) und Systemoptionen konfigurieren können.
 
-- Direkter Download (Windows / Linux / macOS): <https://github.com/gaosichun888/llm-graph-builder/releases/tag/v1.0.0-win>
+- Direkter Download (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases>
 - Erstellungsmethode, Prinzipien des Offline-Laufs und Hinweise zu den Systemeinstellungen: [`desktop/README.md`](desktop/README.md)
 
 > Die Desktop-App enthält keine Neo4j-Datenbank. Nach dem Start tragen Sie in dem Dialog „Mit Neo4j verbinden“ eine lokale oder [Neo4j Aura](https://console.neo4j.io/)-(kostenlose Stufe)-Instanz ein.
