@@ -10,7 +10,7 @@ This application allows you to upload files from various sources (local machine,
 
 Want to **open it and start using it immediately**? A one-click cross-platform desktop app is provided here: double-click to start, and it automatically brings up the built-in backend and loads the UI. The runtime is **fully bundled, and the first start does not need a network**. The UI **defaults to Chinese** (you can switch to English in the upper right) and includes a **System settings** panel, where you can configure large models in the UI (including OpenAI-compatible / custom ones such as **DeepSeek**, Kimi, Zhipu, and others) and system options.
 
-- Direct download (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases>
+- Direct download (Windows / Linux / macOS): <https://github.com/gatesenman/llm-graph-builder/releases> (no release published yet; build from source via [`desktop/README.md`](desktop/README.md))
 - Build method, offline-run principles, and system-settings notes: [`desktop/README.md`](desktop/README.md)
 
 > The desktop app does not bundle a Neo4j database. After start, fill in a local or [Neo4j Aura](https://console.neo4j.io/) (free tier) instance in the "Connect to Neo4j" dialog.
